@@ -3,11 +3,14 @@
 library(shiny)
 library(bslib)
 library(DT)
-suppressPackageStartupMessages(library(tidymodels))
-# Engines of the saved model: named here so that rsconnect installs them online
+suppressPackageStartupMessages({
+  library(dplyr)
+  library(parsnip)
+  library(recipes)
+  library(workflows)
+})
+# Engine of the saved model: named here so that the host installs it
 requireNamespace("ranger", quietly = TRUE)
-requireNamespace("xgboost", quietly = TRUE)
-requireNamespace("kernlab", quietly = TRUE)
 source("R/helpers.R")
 
 ARTIFACT <- "models/final_workflow.rds"

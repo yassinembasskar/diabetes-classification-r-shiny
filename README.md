@@ -40,12 +40,20 @@ own machine before the app**: the saved model then matches your package versions
 2. Paste the `rsconnect::setAccountInfo(...)` line it gives you in the RStudio **Console**. Never save it in a file.
 3. Run `source("deploy.R")`. The public link is printed at the end.
 
+## Publish from GitHub (Posit Connect Cloud)
+
+Choose this repository, the `main` branch and `app.R` as the primary file.
+`manifest.json` lists the R version and packages to install. If you change the
+app's packages or retrain the model with other versions, regenerate it with
+`rsconnect::writeManifest(appPrimaryDoc = "app.R")`.
+
 ## Files
 
 | Path | Role |
 |---|---|
 | `app.R` | Shiny app: Prediction, Evaluation, Model and data |
 | `train_model.R` | Training and evaluation pipeline |
+| `manifest.json` | R version and packages for Posit Connect Cloud |
 | `deploy.R` | Publishes the app to shinyapps.io |
 | `R/helpers.R` | Shared functions |
 | `data/01_load_dataset.R` | Loads `SynthDiabetes2` and exports it to CSV |
