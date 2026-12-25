@@ -1,0 +1,5 @@
+truth,predicted,n
+pos,pos,24
+pos,neg,32
+neg,pos,10
+neg,neg,88

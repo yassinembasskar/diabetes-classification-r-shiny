@@ -1,0 +1,9 @@
+.Rproj.user/
+*.Rproj
+.Rhistory
+.RData
+.Renviron
+.Rprofile
+rsconnect/
+Rplots.pdf
+.DS_Store

@@ -1,0 +1,3 @@
+model,mtry,min_n,trees,tree_depth,learn_rate,sample_size
+Random Forest (tuned),3,40,NA,NA,NA,NA
+XGBoost (tuned),NA,4,268,2,0.012589254117941675,0.5416666666666666
